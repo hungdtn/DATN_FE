@@ -1,0 +1,71 @@
+{
+  "success": true,
+  "message": "Lấy lịch chiếu thành công",
+  "data": {
+    // Thông tin phim (cho header)
+    "movie": {
+      "id": 6,
+      "tenPhim": "LẬT MẶT 6: TÂM VẺ ĐỊNH MỆNH",
+      "posterUrl": "/uploads/movies/poster6.jpg"
+    },
+    
+    // Thông tin rạp
+    "cinema": {
+      "id": 1,
+      "name": "Rạp Beta Thanh Xuân"
+    },
+    
+    // Danh sách ngày (cho date tabs)
+    "availableDates": [
+      {
+        "value": "2024-08-10",
+        "day": 10,
+        "month": "/08",
+        "weekday": "CN"
+      },
+      {
+        "value": "2024-08-11", 
+        "day": 11,
+        "month": "/08",
+        "weekday": "T2"
+      }
+      // ... đến ngày 16
+    ],
+    
+    // Danh sách suất chiếu (KHÔNG có thông tin phòng)
+    "showtimes": [
+      {
+        "id": 1,
+        "date": "2024-08-10",
+        "time": "18:00",
+        "endTime": "22:00",
+        "availableSeats": 75,
+        "totalSeats": 80,
+        "soldOut": false,
+        "format": "2D PHỤ ĐỀ"
+        // ❌ Bỏ thông tin room
+      },
+      {
+        "id": 2,
+        "date": "2024-08-10",
+        "time": "18:30", 
+        "endTime": "22:45",
+        "availableSeats": 58,
+        "totalSeats": 82,
+        "soldOut": false,
+        "format": "2D PHỤ ĐỀ"
+      },
+      {
+        "id": 3,
+        "date": "2024-08-10",
+        "time": "19:00",
+        "endTime": "23:30", 
+        "availableSeats": 76,
+        "totalSeats": 71, // Có thể là lỗi data, nhưng theo hình
+        "soldOut": false,
+        "format": "2D PHỤ ĐỀ"
+      }
+      // ... các suất khác
+    ]
+  }
+}
